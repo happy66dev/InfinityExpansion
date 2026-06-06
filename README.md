@@ -1,4 +1,4 @@
-# InfinityExpansion 无尽贪婪
+# InfinityExpansion 无尽贪婪 [魔改版]
 
 此附属增加了许多的游戏后期物品，比如需要消耗大量资源的"无尽锭"。无尽锭可以用来制作功能强大的装备与机器。
 
@@ -38,3 +38,7 @@ https://ybw0014.net/post/guizhancraft-resource-pack
 ## 更新日志
 
 前往 [官方版介绍页面](https://github.com/Mooy1/InfinityExpansion#changelog) 查看。
+
+## ⭐ Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=happy66dev/InfinityExpansion&type=Date)](https://star-history.com/#happy66dev/InfinityExpansion&Date)
