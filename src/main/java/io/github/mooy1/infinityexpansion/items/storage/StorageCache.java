@@ -46,6 +46,7 @@ import static io.github.mooy1.infinityexpansion.items.storage.StorageUnit.STATUS
  *
  * @author Mooy1
  */
+@SuppressWarnings("deprecation")
 public final class StorageCache {
 
     /* Menu strings */

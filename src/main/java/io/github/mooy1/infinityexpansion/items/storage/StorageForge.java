@@ -17,6 +17,7 @@ import me.mrCookieSlime.Slimefun.api.inventory.BlockMenu;
  * @author Mooy1
  */
 @ParametersAreNonnullByDefault
+@SuppressWarnings("deprecation")
 public final class StorageForge extends CraftingBlock {
 
     public static final MachineRecipeType TYPE = new MachineRecipeType("storage_forge", Storage.STORAGE_FORGE);

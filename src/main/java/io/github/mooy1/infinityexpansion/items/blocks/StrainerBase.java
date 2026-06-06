@@ -36,6 +36,7 @@ import me.mrCookieSlime.Slimefun.api.inventory.DirtyChestMenu;
  *
  * @author Mooy1
  */
+@SuppressWarnings("deprecation")
 @ParametersAreNonnullByDefault
 public final class StrainerBase extends TickingMenuBlock implements RecipeDisplayItem {
 

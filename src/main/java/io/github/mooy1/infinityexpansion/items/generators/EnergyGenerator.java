@@ -31,6 +31,7 @@ import me.mrCookieSlime.Slimefun.api.inventory.DirtyChestMenu;
  * Thanks to panda for some stuff to work off of
  */
 @ParametersAreNonnullByDefault
+@SuppressWarnings("deprecation")
 public final class EnergyGenerator extends MenuBlock implements EnergyNetProvider {
 
     private final GenerationType type;

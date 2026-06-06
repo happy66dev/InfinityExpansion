@@ -35,6 +35,7 @@ import me.mrCookieSlime.Slimefun.api.inventory.DirtyChestMenu;
  * @author Mooy1
  */
 @ParametersAreNonnullByDefault
+@SuppressWarnings("deprecation")
 public final class InfinityReactor extends MenuBlock implements EnergyNetProvider, RecipeDisplayItem {
 
     private static final int INFINITY_INTERVAL = 196000;

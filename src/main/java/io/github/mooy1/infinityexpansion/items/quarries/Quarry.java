@@ -31,6 +31,7 @@ import me.mrCookieSlime.Slimefun.api.inventory.DirtyChestMenu;
  * @author Mooy1
  */
 @ParametersAreNonnullByDefault
+@SuppressWarnings("deprecation")
 public final class Quarry extends AbstractMachineBlock implements RecipeDisplayItem {
 
     private static final boolean ALLOW_NETHER_IN_OVERWORLD =

@@ -28,6 +28,7 @@ import me.mrCookieSlime.Slimefun.api.inventory.BlockMenuPreset;
  *
  * @author Mooy1
  */
+@SuppressWarnings("deprecation")
 public final class VoidHarvester extends AbstractMachineBlock implements RecipeDisplayItem {
 
     public static final RecipeType TYPE = new RecipeType(InfinityExpansion.createKey("void_harvester"), Machines.VOID_HARVESTER);

@@ -37,6 +37,7 @@ import me.mrCookieSlime.Slimefun.api.inventory.BlockMenuPreset;
  *
  * @author Mooy1
  */
+@SuppressWarnings("deprecation")
 public final class AdvancedAnvil extends AbstractEnergyCrafter {
 
     private static final Map<Enchantment, Integer> MAX_LEVELS = Util.getEnchants(Objects.requireNonNull(

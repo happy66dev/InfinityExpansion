@@ -18,6 +18,7 @@ import io.github.thebusybiscuit.slimefun4.core.networks.energy.EnergyNetComponen
 import me.mrCookieSlime.Slimefun.api.inventory.BlockMenu;
 
 @ParametersAreNonnullByDefault
+@SuppressWarnings("deprecation")
 public final class MobDataInfuser extends CraftingBlock implements EnergyNetComponent {
 
     public static final MachineRecipeType TYPE = new MachineRecipeType("mob_data_infuser", MobData.INFUSER);

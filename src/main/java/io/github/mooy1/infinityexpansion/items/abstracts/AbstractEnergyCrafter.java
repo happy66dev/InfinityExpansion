@@ -18,6 +18,7 @@ import me.mrCookieSlime.Slimefun.api.inventory.BlockMenu;
 import me.mrCookieSlime.Slimefun.api.inventory.DirtyChestMenu;
 
 @ParametersAreNonnullByDefault
+@SuppressWarnings("deprecation")
 public abstract class AbstractEnergyCrafter extends TickingMenuBlock implements EnergyNetComponent {
 
     protected final int energy;

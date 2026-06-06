@@ -24,6 +24,7 @@ import me.mrCookieSlime.Slimefun.Objects.handlers.BlockTicker;
  *
  * @author Mooy1
  */
+@SuppressWarnings("deprecation")
 public final class PoweredBedrock extends SlimefunItem implements EnergyNetComponent {
 
     private final int energy;

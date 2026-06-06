@@ -28,6 +28,7 @@ import me.mrCookieSlime.Slimefun.api.inventory.BlockMenuPreset;
  * @author Mooy1
  */
 @ParametersAreNonnullByDefault
+@SuppressWarnings("deprecation")
 public final class GearTransformer extends AbstractEnergyCrafter implements RecipeDisplayItem {
 
     private static final boolean SF = InfinityExpansion.config().getBoolean("balance-options.allow-sf-item-transform");

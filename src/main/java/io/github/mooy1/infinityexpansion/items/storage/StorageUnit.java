@@ -53,6 +53,7 @@ import lombok.Getter;
  * Thanks to FluffyBear for stuff to learn from
  */
 @ParametersAreNonnullByDefault
+@SuppressWarnings("deprecation")
 public final class StorageUnit extends MenuBlock implements DistinctiveItem {
 
     /* Namespaced keys */

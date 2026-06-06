@@ -37,6 +37,7 @@ import me.mrCookieSlime.Slimefun.api.inventory.BlockMenuPreset;
  *
  * @author Mooy1
  */
+@SuppressWarnings("deprecation")
 public final class SingularityConstructor extends AbstractMachineBlock implements RecipeDisplayItem {
 
     private static final List<Recipe> RECIPE_LIST = new ArrayList<>();

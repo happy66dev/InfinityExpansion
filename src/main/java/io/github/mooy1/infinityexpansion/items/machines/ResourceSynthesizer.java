@@ -26,6 +26,7 @@ import me.mrCookieSlime.Slimefun.api.inventory.BlockMenuPreset;
  *
  * @author Mooy1
  */
+@SuppressWarnings("deprecation")
 public final class ResourceSynthesizer extends AbstractMachineBlock implements RecipeDisplayItem {
 
     private static final int[] OUTPUT_SLOTS = {

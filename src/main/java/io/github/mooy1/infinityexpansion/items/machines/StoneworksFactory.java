@@ -32,6 +32,7 @@ import me.mrCookieSlime.Slimefun.api.inventory.DirtyChestMenu;
  * Turns cobble into stuff
  */
 @ParametersAreNonnullByDefault
+@SuppressWarnings("deprecation")
 public final class StoneworksFactory extends AbstractMachineBlock implements RecipeDisplayItem, NotHopperable {
 
     private static final int[] PROCESS_BORDER = { 0, 1, 2, 3, 4, 5, 18, 19, 20, 21, 22, 23 };

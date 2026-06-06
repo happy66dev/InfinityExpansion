@@ -31,6 +31,7 @@ import me.mrCookieSlime.Slimefun.api.inventory.BlockMenu;
 import me.mrCookieSlime.Slimefun.api.inventory.BlockMenuPreset;
 
 @ParametersAreNonnullByDefault
+@SuppressWarnings("deprecation")
 public final class GeoQuarry extends AbstractMachineBlock implements RecipeDisplayItem {
 
     private static final int STATUS = 4;

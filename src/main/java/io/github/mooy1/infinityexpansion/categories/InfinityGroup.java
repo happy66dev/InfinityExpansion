@@ -47,6 +47,7 @@ import me.mrCookieSlime.Slimefun.api.inventory.BlockMenu;
  *
  * @author Mooy1
  */
+@SuppressWarnings("deprecation")
 public final class InfinityGroup extends FlexItemGroup {
 
     private static final int[] INFINITY_RECIPE_SLOTS = {

@@ -38,6 +38,7 @@ import io.github.thebusybiscuit.slimefun4.implementation.items.geo.GEOMiner;
 import io.github.thebusybiscuit.slimefun4.utils.HeadTexture;
 import me.mrCookieSlime.Slimefun.Objects.SlimefunItem.abstractItems.MachineFuel;
 
+@SuppressWarnings("deprecation")
 @UtilityClass
 public final class SlimefunExtension {
 
