@@ -20,6 +20,7 @@ import io.github.mooy1.infinityexpansion.items.Researches;
 import io.github.mooy1.infinityexpansion.items.SlimefunExtension;
 import io.github.mooy1.infinityexpansion.items.blocks.Blocks;
 import io.github.mooy1.infinityexpansion.items.gear.Gear;
+import io.github.mooy1.infinityexpansion.listeners.VanillaBlockRestrictions;
 import io.github.mooy1.infinityexpansion.items.generators.Generators;
 import io.github.mooy1.infinityexpansion.items.machines.Machines;
 import io.github.mooy1.infinityexpansion.items.materials.Materials;
@@ -27,6 +28,7 @@ import io.github.mooy1.infinityexpansion.items.mobdata.MobData;
 import io.github.mooy1.infinityexpansion.items.quarries.Quarries;
 import io.github.mooy1.infinityexpansion.items.storage.Storage;
 import io.github.mooy1.infinityexpansion.items.storage.StorageSaveFix;
+import io.github.mooy1.infinitylib.common.Events;
 import io.github.mooy1.infinitylib.common.Scheduler;
 import io.github.mooy1.infinitylib.core.AbstractAddon;
 import io.github.mooy1.infinitylib.metrics.bukkit.Metrics;
@@ -85,6 +87,9 @@ public final class InfinityExpansion extends AbstractAddon {
         Storage.setup(this);
         Generators.setup(this);
         SlimefunExtension.setup(this);
+
+        // 注册原版工作方块限制监听器，当前仅禁止插件物品参与原版锻造台喵~
+        Events.registerListener(new VanillaBlockRestrictions());
 
         WikiUtils.setupJson(this);
 
